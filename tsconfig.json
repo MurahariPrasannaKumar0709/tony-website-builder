@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "commonjs",
+    "lib": ["es2022", "dom"],
+    "declaration": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "moduleResolution": "node",
+    "jsx": "preserve",
+    "baseUrl": ".",
+    "paths": {
+      "@ui/*": ["packages/ui/*"],
+      "@design-system/*": ["packages/design-system/*"],
+      "@schemas/*": ["packages/schemas/*"],
+      "@ai/*": ["packages/ai/*"]
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}
